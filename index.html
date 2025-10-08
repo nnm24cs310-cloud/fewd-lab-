@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Profile - Deeksha</title>
+  <style>
+    /* Basic Reset */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    /* Body Styling */
+    body {
+      background: #ffe6f0;
+      font-family: 'Segoe UI', sans-serif;
+      color: #d63384;
+      overflow-x: hidden;
+      height: 100vh;
+    }
+
+    /* Heading Styles */
+    h1 {
+      text-align: center;
+      margin-top: 50px;
+      font-size: 48px;
+      color: #ff4d94;
+      text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.2);
+    }
+
+    /* Profile Container */
+    .profile-container {
+      max-width: 600px;
+      margin: 50px auto;
+      background: #fff0f5;
+      padding: 30px;
+      border-radius: 15px;
+      box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+      position: relative;
+      text-align: center;
+      transition: transform 0.3s ease;
+    }
+
+    .profile-container:hover {
+      transform: scale(1.02);
+      box-shadow: 0 12px 30px rgba(0, 0, 0, 0.15);
+    }
+
+    h2 {
+      font-size: 36px;
+      margin-bottom: 15px;
+      color: #ff4d94;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+    }
+
+    /* Profile Image */
+    .profile-pic {
+      width: 150px;
+      height: 150px;
+      border-radius: 50%;
+      object-fit: cover;
+      border: 4px solid #ff99cc;
+      margin-bottom: 20px;
+      transition: transform 0.3s ease;
+    }
+
+    .profile-pic:hover {
+      transform: scale(1.1);
+      cursor: pointer;
+    }
+
+    /* Bio Section */
+    p {
+      font-size: 18px;
+      line-height: 1.8;
+      padding: 0 20px;
+      color: #333;
+    }
+
+    .contact-info {
+      margin-top: 30px;
+      font-size: 16px;
+      color: #333;
+      text-align: left;
+      padding: 0 20px;
+    }
+
+    /* Social Media Links */
+    .social-links {
+      margin-top: 20px;
+    }
+
+    .social-links a {
+      margin: 0 10px;
+      font-size: 24px;
+      color: #d63384;
+      text-decoration: none;
+      transition: color 0.3s ease;
+    }
+
+    .social-links a:hover {
+      color: #ff4d94;
+    }
+
+    /* Button Styling */
+    .btn {
+      background-color: #ff4d94;
+      color: white;
+      padding: 12px 20px;
+      font-size: 16px;
+      border: none;
+      border-radius: 25px;
+      cursor: pointer;
+      transition: background-color 0.3s ease, transform 0.3s ease;
+      margin-top: 20px;
+    }
+
+    .btn:hover {
+      background-color: #ff66b2;
+      transform: translateY(-3px);
+    }
+
+    /* Balloon Animation */
+    .balloon {
+      position: absolute;
+      width: 30px;
+      height: 40px;
+      background: pink;
+      border-radius: 50%;
+      animation: float 8s infinite ease-in;
+      opacity: 0.7;
+    }
+
+    .balloon::before {
+      content: "";
+      position: absolute;
+      bottom: -10px;
+      left: 50%;
+      width: 2px;
+      height: 20px;
+      background: #d63384;
+      transform: translateX(-50%);
+    }
+
+    @keyframes float {
+      0% {
+        transform: translateY(100vh) translateX(0);
+        opacity: 0;
+      }
+      20% {
+        opacity: 0.8;
+      }
+      100% {
+        transform: translateY(-100vh) translateX(50px);
+        opacity: 0;
+      }
+    }
+
+    /* Multiple Balloons with delay */
+    .balloon:nth-child(1) { left: 10%; animation-delay: 0s; }
+    .balloon:nth-child(2) { left: 30%; animation-delay: 2s; background: #ff99cc; }
+    .balloon:nth-child(3) { left: 50%; animation-delay: 4s; background: #ffcce6; }
+    .balloon:nth-child(4) { left: 70%; animation-delay: 1s; background: #ff66b2; }
+    .balloon:nth-child(5) { left: 90%; animation-delay: 3s; background: #ffb3d9; }
+
+    /* Responsive Design */
+    @media (max-width: 768px) {
+      h1 {
+        font-size: 36px;
+      }
+
+      .profile-container {
+        padding: 20px;
+      }
+
+      .profile-pic {
+        width: 120px;
+        height: 120px;
+      }
+
+      .contact-info {
+        font-size: 14px;
+      }
+
+      .btn {
+        font-size: 14px;
+        padding: 10px 15px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Floating Heart Balloons -->
+  <div class="balloon"></div>
+  <div class="balloon"></div>
+  <div class="balloon"></div>
+  <div class="balloon"></div>
+  <div class="balloon"></div>
+
+  <!-- Profile Section -->
+  <h1>My Profile</h1>
+
+  <div class="profile-container">
+    <h2>Deeksha</h2>
+    
+    <!-- Profile Image -->
+    <img src="dee.png" alt="Deeksha's photo" class="profile-pic">
+
+    <p>
+      I'm a passionate Computer Science Engineering student who loves exploring the intersection of technology and creativity. From designing websites to solving logic puzzles, I enjoy learning new things every day. I believe in hard work, continuous improvement, and always staying curious in this fast-moving digital world.
+    </p>
+
+    <!-- Contact Info -->
+    <div class="contact-info">
+      📧 Email: deeksha@example.com<br>
+      📞 Phone: +91 98765 43210<br>
+      📍 Address: 123 Pink Lane, Tech City, India
+    </div>
+
+    <!-- Social Media Links -->
+    <div class="social-links">
+      <a href="https://www.linkedin.com/in/deeksha" target="_blank" title="LinkedIn">🔗</a>
+      <a href="https://github.com/deeksha" target="_blank" title="GitHub">🐱</a>
+      <a href="https://twitter.com/deeksha" target="_blank" title="Twitter">🐦</a>
+    </div>
+
+    <!-- Action Button -->
+    <button class="btn" onclick="window.location.href='mailto:deeksha@example.com'">Send Message</button>
+  </div>
+
+</body>
+</html>
+

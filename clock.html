@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body{
+            background-color: aqua;
+            
+        }
+        
+        #myclock{
+            margin: 5px;
+            padding:20px;
+            font-size: 20px;
+            
+            
+            width: 80px;
+            height: 20px;
+            background-color: black;
+            color: red;
+            border: 1px dashed blue;
+            justify-content: center;
+            border-radius: 10px;
+        }
+    </style>
+</head>
+<body>
+    <h3>Javascript clock:</h3>
+    <div id="myclock"></div>
+    <script>
+        function clock(){
+            let now=new Date();
+        var hours=now.getHours().toString();
+        var minutes=now.getMinutes().toString();
+        var seconds=now.getSeconds().toString();
+
+        var timeval=`${hours}:${minutes}:${seconds}`;
+        document.getElementById("myclock").innerHTML=timeval;
+
+        }
+        clock();
+        setInterval(clock,1000);
+        
+    </script>
+</body>
+</html>

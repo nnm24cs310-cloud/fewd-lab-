@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html>
+<body>
+<h1>Multiplication Tables from 1 to 10</h1>
+
+<h2>Multiplication Table of 3</h2>
+<p id="table3"></p>
+
+<h2>Multiplication Table of 4</h2>
+<p id="table4"></p>
+
+<script>
+let output3 = "";
+let output4 = "";
+
+for (let i = 1; i <= 10; i++) {
+    output3 += "3 x " + i + " = " + (i * 3) + "<br>";
+    output4 += "4 x " + i + " = " + (i * 4) + "<br>";
+}
+
+document.getElementById("table3").innerHTML = output3;
+document.getElementById("table4").innerHTML = output4;
+</script>
+
+</body>
+</html>
+
